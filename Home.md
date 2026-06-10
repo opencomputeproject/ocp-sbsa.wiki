@@ -54,6 +54,7 @@ Specification | _TBD_ | _TBD_ | _TBD_
 
 Event | Title | Recording| Slides
 -- | -- | -- | --
-Specification | _TBD_ | _TBD_ | _TBD_
+[OCP EMEA Summit 2026](https://2026ocpemea.fnvirtual.app/a/schedule/)|Establishing Hardware Requirements for Arm-based Servers in OCP | [Video](https://www.youtube.com/watch?v=s_9_OHj3xvo) | [Slides](https://drive.google.com/file/d/1L9kojnqpZ-Y_FePEDxG-aXszfWh0ef8r/view)
+
 
 
