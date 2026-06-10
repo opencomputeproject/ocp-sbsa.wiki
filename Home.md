@@ -1,10 +1,10 @@
 # Disclaimer
-Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.
 
 # Welcome
 Welcome to the OCP Server Base System Architecture (SBSA) for Arm-based Servers Workstream.
 
-This workstream is a closed CLA Workstream under [OCP Server Project](https://www.opencompute.org/projects/server)
+This workstream is a closed CLA Workstream under [OCP Server Project](https://www.opencompute.org/community/server)
 
 # Charter
 
@@ -34,7 +34,7 @@ The workstream will not cover:
 _TBD_
 
 # Mailing List
-Subscribe to get updates from SBMR WS and provide your feedback via public mailing list [OCP SBSA at Groups.io](https://ocp-all.groups.io/g/ocp-sbsa)
+Subscribe to get updates from SBSA WS and provide your feedback via public mailing list [OCP SBSA at Groups.io](https://ocp-all.groups.io/g/ocp-sbsa)
 
 # Published Documents
 
@@ -54,7 +54,7 @@ Specification | _TBD_ | _TBD_ | _TBD_
 
 Event | Title | Recording| Slides
 -- | -- | -- | --
-[OCP EMEA Summit 2026](https://2026ocpemea.fnvirtual.app/a/schedule/)|Establishing Hardware Requirements for Arm-based Servers in OCP | [Video](https://www.youtube.com/watch?v=s_9_OHj3xvo) | [Slides](https://drive.google.com/file/d/1L9kojnqpZ-Y_FePEDxG-aXszfWh0ef8r/view)
+[OCP EMEA Summit 2026](https://www.opencompute.org/events/past-events/2026-ocp-emea-summit)|Establishing Hardware Requirements for Arm-based Servers in OCP | [Video](https://www.youtube.com/watch?v=s_9_OHj3xvo) | [Slides](https://drive.google.com/file/d/1L9kojnqpZ-Y_FePEDxG-aXszfWh0ef8r/view)
 
 
 
