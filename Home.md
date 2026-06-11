@@ -30,8 +30,10 @@ The workstream will not cover:
 
 
 # Workstream Leadership
+[Dong Wei (Arm)](mailto:dong.wei@arm.com)
 
-_TBD_
+[Samer El-Haj-Mahmoud (Arm)](mailto:samer.el-haj-mahmoud@arm.com)
+
 
 # Mailing List
 Subscribe to get updates from SBSA WS and provide your feedback via public mailing list [OCP SBSA at Groups.io](https://ocp-all.groups.io/g/ocp-sbsa)
