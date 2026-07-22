@@ -50,7 +50,7 @@ Specification | _TBD_ | _TBD_ | _TBD_
 
 Type | Title | Revision | Date
 -- | -- | -- | --
-Specification | _TBD_ | _TBD_ | _TBD_
+Historical Specification | [Arm Server Base System Architecture (SBSA)](https://developer.arm.com/documentation/den0029/j/) | 8.0 | 24 Jul 2025
 
 # Presentations
 
