@@ -35,8 +35,8 @@ The workstream will not cover:
 [Samer El-Haj-Mahmoud (Arm)](mailto:samer.el-haj-mahmoud@arm.com)
 
 
-# Mailing List
-Subscribe to get updates from SBSA WS and provide your feedback via public mailing list [OCP SBSA at Groups.io](https://ocp-all.groups.io/g/ocp-sbsa)
+# Contact
+If you have any questions, or would like to join this working stream, please send an e-mail to the following e-mail alias: [ocp-sbsa@OCP-All.groups.io](mailto:ocp-sbsa@OCP-All.groups.io) 
 
 # Published Documents
 
