@@ -44,7 +44,7 @@ If you have any questions, or would like to join this working stream, please sen
 
 Type | Title | Revision | Date
 -- | -- | -- | --
-Specification | _TBD_ | _TBD_ | _TBD_
+Specification | [OCP Server Base System Architecture (SBSA)](https://drive.google.com/file/d/1yzGbDpvsOm_BmoMMcAroXYYJ44nMHhrq/view?usp=sharing) | 8.1 ALP3 (WIP) | 28 Sept 2026
 
 ## Historical
 
